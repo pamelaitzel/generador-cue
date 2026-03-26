@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Generador CUE</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <section class="card">
+      <h1>Generador de Código Único Estudiantil</h1>
+      
+
+      <form class="form" id="cueForm" novalidate>
+        <div class="grid">
+          <div class="field">
+            <label for="nombre">Nombre(s)</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Ej. Pamela" />
+          </div>
+
+          <div class="field">
+            <label for="apellidoPaterno">Apellido Paterno</label>
+            <input type="text" id="apellidoPaterno" name="apellidoPaterno" placeholder="Ej. Gutierrez" />
+          </div>
+
+          <div class="field">
+            <label for="apellidoMaterno">Apellido Materno</label>
+            <input type="text" id="apellidoMaterno" name="apellidoMaterno" placeholder="Ej. Gonzalez" />
+          </div>
+
+          <div class="field">
+            <label for="fechaNacimiento">Fecha de Nacimiento</label>
+            <input type="date" id="fechaNacimiento" name="fechaNacimiento" />
+          </div>
+
+          <div class="field">
+            <label for="genero">Género</label>
+            <select id="genero" name="genero">
+              <option value="">Seleccione</option>
+              <option value="H">Hombre (H)</option>
+              <option value="M">Mujer (M)</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="entidad">Entidad Federativa</label>
+            <select id="entidad" name="entidad">
+              <option value="">Seleccione</option>
+              <option value="AS">Aguascalientes</option>
+              <option value="BC">Baja California</option>
+              <option value="BS">Baja California Sur</option>
+              <option value="CC">Campeche</option>
+              <option value="CL">Coahuila</option>
+              <option value="CM">Colima</option>
+              <option value="CS">Chiapas</option>
+              <option value="CH">Chihuahua</option>
+              <option value="DF">Ciudad de México</option>
+              <option value="DG">Durango</option>
+              <option value="GT">Guanajuato</option>
+              <option value="GR">Guerrero</option>
+              <option value="HG">Hidalgo</option>
+              <option value="JC">Jalisco</option>
+              <option value="MC">México</option>
+              <option value="MN">Michoacán</option>
+              <option value="MS">Morelos</option>
+              <option value="NT">Nayarit</option>
+              <option value="NL">Nuevo León</option>
+              <option value="OC">Oaxaca</option>
+              <option value="PL">Puebla</option>
+              <option value="QT">Querétaro</option>
+              <option value="QR">Quintana Roo</option>
+              <option value="SP">San Luis Potosí</option>
+              <option value="SL">Sinaloa</option>
+              <option value="SR">Sonora</option>
+              <option value="TC">Tabasco</option>
+              <option value="TS">Tamaulipas</option>
+              <option value="TL">Tlaxcala</option>
+              <option value="VZ">Veracruz</option>
+              <option value="YN">Yucatán</option>
+              <option value="ZS">Zacatecas</option>
+            </select>
+          </div>
+
+          <div class="field full-width">
+            <label for="matricula">Matrícula Estudiantil</label>
+            <input
+              type="text"
+              id="matricula"
+              name="matricula"
+              maxlength="9"
+              placeholder="Ej. 202315984"
+              inputmode="numeric"
+            />
+            <small id="matriculaError" class="error-message"></small>
+          </div>
+        </div>
+      </form>
+
+      <section class="result-box">
+        <h2>CUE generado</h2>
+        <p id="resultado" class="result-text">Completa los datos para generar el CUE</p>
+      </section>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
